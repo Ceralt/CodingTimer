@@ -1,0 +1,14 @@
+bin/
+obj/
+desktop-exe/
+publish/
+standalone/
+
+*.user
+*.suo
+*.cache
+*.tmp
+*.bak
+
+ui-check*.png
+*.log
